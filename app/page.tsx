@@ -13,8 +13,8 @@ export default function Page() {
       <div className="flex w-full max-w-md min-w-0 flex-col gap-6">
         <div>
           {title}
-          <p className="font-mono text-xs text-muted-foreground">
-            (Press <kbd>d</kbd> to toggle dark mode)
+          <p className="text-xs text-muted-foreground">
+            오늘 할 일을 하나씩 차근차근 정리해봐요
           </p>
         </div>
         <TodoList />
