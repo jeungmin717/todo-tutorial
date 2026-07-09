@@ -13,6 +13,9 @@ export default function Page() {
       <div className="flex w-full max-w-md min-w-0 flex-col gap-6">
         <div>
           {title}
+          <p className="text-sm text-muted-foreground">
+            해야 할 일이 아니라, 살아가야 할 하루의 목록.
+          </p>
           <p className="font-mono text-xs text-muted-foreground">
             (Press <kbd>d</kbd> to toggle dark mode)
           </p>
